@@ -2,5 +2,5 @@
 django-debug-toolbar==9.0.0
 django-extensions==4.1
 faker==40.69.0
-ruff==0.17.6
-selenium==4.54.0
+ruff==0.17.7
+selenium==4.55.0
